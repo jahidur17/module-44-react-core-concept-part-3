@@ -1,5 +1,6 @@
 import './App.css'
 import ControlledFiled from './components/ControlledFiled/ControlledFiled'
+import FamilyTree from './components/FamilyTree/FamilyTree'
 import FormAction from './components/FormAction/FormAction'
 import ProductManagement from './components/ProductManagement/ProductManagement'
 import SimpleForm from './components/SimpleForm/SimpleForm'
@@ -19,7 +20,8 @@ function App() {
       {/* <ControlledFiled></ControlledFiled> */}
       {/* <UnControlledFiled></UnControlledFiled> */}
       {/* <HookForm></HookForm> */}
-      <ProductManagement></ProductManagement>
+      {/* <ProductManagement></ProductManagement> */}
+      <FamilyTree></FamilyTree>
       
        
     </>
